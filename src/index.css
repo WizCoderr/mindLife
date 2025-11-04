@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* MindLoFi Design System - Neuro-Inclusive Dark Theme */
+    
+    /* Core Colors - Deep blacks and electric blues */
+    --background: 220 20% 6%;
+    --foreground: 210 40% 98%;
+    
+    --card: 220 25% 8%;
+    --card-foreground: 210 40% 98%;
+    
+    --popover: 220 25% 10%;
+    --popover-foreground: 210 40% 98%;
+    
+    /* Primary - Electric Blue */
+    --primary: 215 100% 60%;
+    --primary-foreground: 210 40% 98%;
+    --primary-glow: 215 100% 70%;
+    
+    /* Secondary - Cyan Accent */
+    --secondary: 190 95% 55%;
+    --secondary-foreground: 220 20% 10%;
+    
+    /* Muted - Subtle backgrounds */
+    --muted: 220 20% 12%;
+    --muted-foreground: 215 20% 65%;
+    
+    /* Accent - Wellness Purple */
+    --accent: 260 60% 65%;
+    --accent-foreground: 210 40% 98%;
+    
+    /* Destructive */
+    --destructive: 0 70% 60%;
+    --destructive-foreground: 210 40% 98%;
+    
+    /* Borders & Inputs */
+    --border: 220 25% 18%;
+    --input: 220 25% 15%;
+    --ring: 215 100% 60%;
+    
+    /* Radius - Soft and rounded */
+    --radius: 1rem;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(215 100% 60%), hsl(190 95% 55%));
+    --gradient-hero: linear-gradient(180deg, hsl(220 20% 6%), hsl(220 25% 10%));
+    --gradient-card: linear-gradient(135deg, hsl(220 25% 8%), hsl(220 20% 12%));
+    --gradient-glow: radial-gradient(circle at 50% 50%, hsl(215 100% 60% / 0.15), transparent 70%);
+    
+    /* Shadows */
+    --shadow-glow: 0 0 40px hsl(215 100% 60% / 0.3);
+    --shadow-card: 0 10px 30px -10px hsl(220 25% 4% / 0.5);
+    --shadow-elegant: 0 20px 50px -15px hsl(215 100% 60% / 0.2);
+    
+    /* Animations */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--background));
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--primary) / 0.5);
+    border-radius: 5px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--primary));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
